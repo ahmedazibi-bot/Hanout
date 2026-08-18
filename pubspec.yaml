@@ -1,0 +1,30 @@
+name: seven_anout
+description: تطبيق إدارة متجر 7anout للمحلات الجزائرية الصغيرة - A complete offline store management application for small Algerian shops.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.18.0
+  sqflite: ^2.2.6
+  path_provider: ^2.0.13
+  path: ^1.8.2
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-you: true
+
+  assets:
+    - assets/
